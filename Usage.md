@@ -55,4 +55,8 @@ NPCs and objects that change form based on game state (for example, a bank chest
 
 Click a group's **Export** button to copy it to the clipboard as a line of text, which you can paste anywhere, such as a chat message. To add a shared group, copy its text and click **Import group** at the top of the panel. The group is added to the end of your list with all of its settings. Line breaks added when the text was pasted are ignored.
 
+## Example
 
+Problem: You want to highlight all objects and NPCs that can be used to bank. However, setting the `Options` filter to "bank" isn't enough, since there are several objects (e.g. bank chest) that have the "Use" menu option instead of "Bank". Conversely, setting the "Names" filter to "bank*" is too broad, as it will highlight unusable bank booths and other erroneous objects.
+
+Solution: Set the `Options` filter to "bank,deposit" and add entries to the `Names` filter as you see them, such as "bank chest" and "bank crab".
